@@ -7,7 +7,13 @@ Versión online de solo lectura de mis cursos de estudio, con diagramas, animaci
 - **CodeIgniter 3**: PHP y CodeIgniter para nivel senior.
 - **Gemini Personal**: guía de uso.
 
-**Ver online:** https://christian-tong.github.io/qa-senior-playwright/
+**Ver online:** https://christian-tong.github.io/cursos/ (pantalla de inicio con todos los cursos)
+
+Enlaces directos:
+- QA Senior · Playwright: https://christian-tong.github.io/cursos/#/c/playwright-ts
+- QA Automation: https://christian-tong.github.io/cursos/#/c/qa-automation
+- CodeIgniter 3: https://christian-tong.github.io/cursos/#/c/codeigniter-3
+- Gemini Personal: https://christian-tong.github.io/cursos/#/c/gemini-personal
 
 - Es un único `index.html` generado desde el portal del curso (`pnpm build:tablet Playwright-TS QA-Automation Codeigniter-v3 Gemini-Personal`).
 - Los laboratorios (Campus Demo, Docker, JMeter, Swagger) y el Tutor QA con modelo local **no se publican**; tampoco la documentación oficial copiada: se ejecutan solo en local.
