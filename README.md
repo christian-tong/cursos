@@ -14,6 +14,7 @@ Enlaces directos:
 - QA Automation: https://christian-tong.github.io/cursos/#/c/qa-automation
 - CodeIgniter 3: https://christian-tong.github.io/cursos/#/c/codeigniter-3
 - Gemini Personal: https://christian-tong.github.io/cursos/#/c/gemini-personal
+- **Audios de QA Senior** (para escuchar sin pantalla): https://christian-tong.github.io/cursos/audio/
 
 - Es un único `index.html` generado desde el portal del curso (`pnpm build:tablet Playwright-TS QA-Automation Codeigniter-v3 Gemini-Personal`).
 - Los laboratorios (Campus Demo, Docker, JMeter, Swagger) y el Tutor QA con modelo local **no se publican**; tampoco la documentación oficial copiada: se ejecutan solo en local.

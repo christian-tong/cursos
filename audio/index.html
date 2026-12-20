@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA Senior · audios</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 0 auto; padding: 1rem; background: #0f172a; color: #e2e8f0; }
+  h1 { font-size: 1.4rem; } p { color: #94a3b8; }
+  li { list-style: none; margin: 0 0 1.25rem; padding: 0.75rem; border: 1px solid #334155; border-radius: 0.75rem; }
+  h2 { font-size: 1.05rem; margin: 0 0 0.5rem; } audio { width: 100%; }
+  a { color: #93c5fd; }
+</style>
+</head>
+<body>
+<h1>QA Senior · aprender con audífonos</h1>
+<p>Un audio por lección de la ruta corta (11–13 min) y el simulacro de 28 preguntas. Cuando oigas una pausa, responde en voz alta antes de escuchar la respuesta. Voz sintética local de Windows.</p>
+<ol>
+  <li><h2>1 · QA funcional y QMetry</h2><audio controls preload="none" src="01-qa-funcional.mp3"></audio></li>
+  <li><h2>2 · JMeter</h2><audio controls preload="none" src="02-jmeter.mp3"></audio></li>
+  <li><h2>3 · HTTP y OpenAPI</h2><audio controls preload="none" src="03-http-openapi.mp3"></audio></li>
+  <li><h2>4 · Playwright y Gherkin</h2><audio controls preload="none" src="04-playwright-gherkin.mp3"></audio></li>
+  <li><h2>5 · Scrum</h2><audio controls preload="none" src="05-scrum.mp3"></audio></li>
+  <li><h2>6 · Fundamentos</h2><audio controls preload="none" src="06-fundamentos.mp3"></audio></li>
+  <li><h2>7 · UAT, volumen y SQL</h2><audio controls preload="none" src="07-uat-volumen-sql.mp3"></audio></li>
+  <li><h2>8 · Simulacro de entrevista (38 min)</h2><audio controls preload="none" src="08-simulacro.mp3"></audio></li>
+</ol>
+<p><a href="../#/c/playwright-ts">Volver al curso</a></p>
+<script>
+  // why: al terminar un audio empieza el siguiente, para escuchar sin tocar la pantalla
+  const players = [...document.querySelectorAll('audio')];
+  players.forEach((a, i) => a.addEventListener('ended', () => players[i + 1]?.play()));
+</script>
+</body>
+</html>
